@@ -1,0 +1,23 @@
+@media (prefers-reduced-motion: reduce) {
+  .icon {
+    animation: none;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.container {
+  display: grid;
+  min-height: 16rem;
+  place-items: center;
+}
+
+.icon {
+  color: var(--color-primary);
+  font-size: 4.8rem;
+  animation: spin 1s linear infinite;
+}
